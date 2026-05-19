@@ -1,0 +1,27 @@
+[2026-05-19--10-51-11 INFO actix_server::builder] starting 5 workers
+[2026-05-19--10-51-11 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2026-05-19--10-51-11 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2026-05-19--10-51-12 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2026-05-19--10-51-13 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2026-05-19--10-51-13 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2026-05-19--10-51-13 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: 4uhE2ZjUceCVSXhqkeTxdMqpfBL431rKqVpJ81pwZNt3
+[2026-05-19--10-51-13 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [86, 141, 72, 151, 127, 0, 88, 78, 211, 14, 60, 255, 126, 199, 69, 245, 199, 225, 53, 31, 191, 88, 73, 101, 32, 242, 12, 161, 42, 215, 211, 62, 58, 18, 190, 181, 86, 242, 60, 12, 26, 110, 218, 70, 130, 21, 211, 203, 0, 126, 41, 191, 74, 140, 175, 199, 191, 192, 66, 79, 253, 177, 174, 196]
+[2026-05-19--10-51-14 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2026-05-19--10-51-14 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey HmP7XUc3czs7T85WDaHUCWy2dWCFbQgWcUsvq1SpB5br
+[2026-05-19--10-51-14 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2026-05-19--10-51-29 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2026-05-19--10-51-30 INFO txtx::svm::deploy_program] Program Created - Program 34jQtZLrwp3U3SRsG3euwcpav4d3YRehwb3zasYt16Qk has been deployed
+[2026-05-19--10-51-31 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2026-05-19--10-51-36 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59952.
+[2026-05-19--10-51-40 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59964.
+[2026-05-19--10-51-40 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59972.
+[2026-05-19--10-51-41 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59986.
+[2026-05-19--10-51-41 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59996.
+[2026-05-19--10-53-04 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:40962.
+[2026-05-19--10-53-08 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:40978.
+[2026-05-19--10-53-13 INFO actix_server::accept] accept thread stopped
+[2026-05-19--10-53-13 INFO actix_server::worker] shutting down idle worker
+[2026-05-19--10-53-13 INFO actix_server::worker] shutting down idle worker
+[2026-05-19--10-53-13 INFO actix_server::worker] shutting down idle worker
+[2026-05-19--10-53-13 INFO actix_server::worker] shutting down idle worker
+[2026-05-19--10-53-13 INFO actix_server::worker] shutting down idle worker
